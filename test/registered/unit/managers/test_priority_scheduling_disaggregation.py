@@ -372,7 +372,6 @@ class TestOptimisticPrefillCacheOwnership(unittest.TestCase):
         cache.finish = MagicMock()
         scheduler = SimpleNamespace(
             tree_cache=cache,
-            clear_pending_chunk_send=MagicMock(),
             ps=SimpleNamespace(tp_rank=0),
             req_to_metadata_buffer_idx_allocator=MagicMock(),
             output_streamer=MagicMock(),
@@ -445,7 +444,6 @@ class TestOptimisticPrefillCacheOwnership(unittest.TestCase):
         scheduler = SimpleNamespace(
             tree_cache=MagicMock(),
             req_to_metadata_buffer_idx_allocator=MagicMock(),
-            clear_pending_chunk_send=MagicMock(),
         )
         sender = MagicMock()
         req = SimpleNamespace(

@@ -479,7 +479,6 @@ class TestOptimisticPrefillMambaRetryRelease(CustomTestCase):
             metrics_reporter=SimpleNamespace(enable_metrics=False),
             processed_tokens_counter=0,
             release_aborted_request=lambda req: None,
-            clear_pending_chunk_send=lambda req: None,
             prefill_launched_reqs=KeyedReqList(ListKind.PREFILL_LAUNCHED),
         )
         with patch(
